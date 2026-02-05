@@ -1,0 +1,10 @@
+[general]
+name=Irrigation Calc
+qgisMinimumVersion=3.0
+description=Ferramentas para calculos de irrigacao e dimensionamento
+version=0.0.1
+author=Lucas
+email=lucas@example.com
+about=Plugin para auxiliar em calculos de irrigacao e dimensionamento hidraulico.
+icon=icon.png
+experimental=True

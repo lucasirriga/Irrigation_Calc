@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/plugins/Irrigation_Calc" >
+        <file>icon.svg</file>
+    </qresource>
+</RCC>
