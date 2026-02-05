@@ -156,10 +156,8 @@ def main():
     md5 = calculate_md5(zip_path)
     print(f"MD5: {md5}")
     
-    # Assuming GitHub Pages or Raw content access
-    # URL needs to be generic or specific.
-    # To make it easy, we assume a standard github raw url for now, user needs to change it.
-    repo_url = "https://github.com/USERNAME/REPO_NAME/raw/main/dist/Irrigation_Calc.zip"
+    # Updated based on git remote
+    repo_url = "https://github.com/lucasirriga/Irrigation_Calc/raw/main/dist/Irrigation_Calc.zip"
     # Or raw.githubusercontent ...
     
     print("Updating plugins.xml...")
